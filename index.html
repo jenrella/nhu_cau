@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo cáo nghiên cứu nhu cầu thị trường</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.5;
+            color: #333;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f0f2f5;
+        }
+        header {
+            background: #fff;
+            padding: 20px;
+            border-bottom: 3px solid #0056b3;
+            margin-bottom: 20px;
+            border-radius: 8px 8px 0 0;
+        }
+        h1 { color: #0056b3; margin: 0; font-size: 24px; }
+        .version-info { font-size: 14px; color: #666; margin-top: 5px; }
+        
+        /* Tab System */
+        .tabs { display: flex; gap: 5px; margin-bottom: -1px; }
+        .tab-btn {
+            padding: 12px 25px;
+            cursor: pointer;
+            background: #e4e6eb;
+            border: 1px solid #ccc;
+            border-bottom: none;
+            border-radius: 8px 8px 0 0;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .tab-btn.active { background: #fff; color: #0056b3; border-top: 3px solid #0056b3; }
+        .tab-content {
+            background: #fff;
+            padding: 25px;
+            border: 1px solid #ccc;
+            border-radius: 0 0 8px 8px;
+            display: none;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .tab-content.active { display: block; }
+
+        /* Table Design */
+        .table-wrap { overflow-x: auto; margin-bottom: 30px; }
+        h2 { background: #0056b3; color: #fff; padding: 10px 15px; font-size: 18px; margin: 20px 0 10px 0; border-radius: 4px; }
+        table { width: 100%; border-collapse: collapse; background: #fff; font-size: 13.5px; }
+        th, td { border: 1px solid #bdc3c7; padding: 10px; text-align: left; vertical-align: top; }
+        th { background: #f8f9fa; color: #2c3e50; }
+        tr:nth-child(even) { background-color: #fcfcfc; }
+        td { white-space: pre-wrap; } /* Giữ nguyên xuống dòng */
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Báo cáo nghiên cứu nhu cầu thị trường</h1>
+    <div class="version-info">Version 02 | Updated on 16Dec2025</div>
+</header>
+
+<div class="tabs">
+    <div class="tab-btn active" onclick="showTab(0)">Tab 1: "Điểm chạm" Văn hóa & Rào cản</div>
+    <div class="tab-btn" onclick="showTab(1)">Tab 2: Thẩm định Mô hình Vận hành</div>
+    <div class="tab-btn" onclick="showTab(2)">Tab 3: Nhu cầu 12 dịch vụ</div>
+</div>
+
+<div id="tab0" class="tab-content active">
+    <h2>Dữ liệu LEP (Limited English Proficiency)</h2>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>Nhóm</th><th>Tỷ lệ LEP</th><th>Ghi chú</th></tr></thead>
+            <tbody>
+                <tr><td>Người Việt nhập cư</td><td>64-65%</td><td>Cao nhất trong các nhóm nhập cư châu Á</td></tr>
+                <tr><td>Tất cả người Việt tại Mỹ</td><td>44%</td><td>Gần gấp đôi người Mỹ gốc Á nói chung (26%)</td></tr>
+                <tr><td>Người Việt sinh tại Mỹ</td><td>10%</td><td>Thấp hơn đáng kể</td></tr>
+                <tr><td>Người cao tuổi (65+) nhập cư</td><td>~77%+</td><td>Nhóm cần hỗ trợ nhất</td></tr>
+                <tr><td>Người Việt sử dụng y học cổ truyền</td><td>91%</td><td></td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>Hậu quả của rào cản ngôn ngữ trong y tế</h2>
+    <div class="table-wrap">
+        <table>
+            <tbody><tr><td>49.1% bệnh nhân LEP gặp tổn thương thể chất do lỗi y khoa</td></tr></tbody>
+        </table>
+    </div>
+
+    <h2>Cơ hội cho CVH</h2>
+    <div class="table-wrap">
+        <table>
+            <tbody><tr><td>Dữ liệu này ủng hộ mạnh mẽ các tính năng cốt lõi:
+24/7 Access to Care - Bác sĩ Việt sẵn sàng 24/7 giúp loại bỏ hoàn toàn rào cản ngôn ngữ
+Service & Medical Chat - Giảm "phone anxiety" khi phải gọi điện bằng tiếng Anh
+Onboarding - Tạo Health Overview bằng tiếng Việt, giải quyết vấn đề bệnh nhân không nhớ tên thuốc/bệnh án tiếng Anh
+Video Visit với bác sĩ Việt - Giao tiếp trực tiếp không qua phiên dịch</td></tr></tbody>
+        </table>
+    </div>
+
+    <h2>Hành vi dùng thuốc và rủi ro tương tác</h2>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>Chỉ số</th><th>Tỷ lệ</th></tr></thead>
+            <tbody>
+                <tr><td>Người Việt nhập cư dùng Y học Cổ truyền Việt</td><td>68%</td></tr>
+                <tr><td>Người cao tuổi gốc Á dùng thảo dược</td><td>25%</td></tr>
+                <tr><td>Người Mỹ gốc Á tiết lộ việc dùng thảo dược cho bác sĩ</td><td>Chỉ 16%</td></tr>
+                <tr><td>Người dùng CAM(Y học cổ truyền, thảo dược) thảo luận với bác sĩ trong lần khám</td><td>Chỉ 26%</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>Rủi ro từ Polypharmacy (đa thuốc)</h2>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>Chỉ số</th><th>Dữ liệu</th></tr></thead>
+            <tbody>
+                <tr><td>Người cao tuổi (65+) dùng 5+ thuốc</td><td>39-44%</td></tr>
+                <tr><td>Người cao tuổi có ít nhất một thuốc không phù hợp (PIMs)</td><td>68%</td></tr>
+                <tr><td>Nhập viện do phản ứng có hại của thuốc (ADR) hàng năm (65+)</td><td>~99,628 ca</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>Cơ hội cho CVH (Rủi ro thuốc)</h2>
+    <div class="table-wrap">
+        <table>
+            <tbody><tr><td>Dữ liệu này ủng hộ mạnh mẽ tính năng:
+CMR & TMR (Medication Review) - Bác sĩ Việt am hiểu cả Tây y và thảo dược Đông y để tư vấn tương tác thuốc, giảm rủi ro nhập viện.</td></tr></tbody>
+        </table>
+    </div>
+</div>
+
+<div id="tab1" class="tab-content">
+    <h2>Dữ liệu về độ chính xác và lo ngại</h2>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>Chỉ số</th><th>Dữ liệu</th></tr></thead>
+            <tbody>
+                <tr><td>Độ chính xác chẩn đoán telehealth so với khám trực tiếp</td><td>86.9%</td></tr>
+                <tr><td>Vụ kiện y khoa telehealth liên quan đến chẩn đoán</td><td>>70%</td></tr>
+                <tr><td>Người Mỹ bị chẩn đoán sai hàng năm</td><td>12 triệu</td></tr>
+                <tr><td>Bệnh nhân lo ngại về chẩn đoán qua video</td><td>>40%</td></tr>
+                <tr><td>Người xem lỗi AI là rào cản lớn nhất</td><td>83%</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>Một số kết quả nghiên cứu khác</h2>
+    <div class="table-wrap">
+        <table>
+            <tbody>
+                <tr><td>53% ưu tiên khám trực tiếp khi chi phí bằng nhau (vì tin tưởng hơn)</td></tr>
+                <tr><td>Khi được giải thích AI có độ chính xác cao hơn (từ nghiên cứu khoa học), mức chấp nhận tăng đáng kể (OR=1.25)</td></tr>
+                <tr><td>63% chấp nhận đơn thuốc khi có bác sĩ giám sát, nhưng chỉ 28% chấp nhận đơn thuốc do AI viết không có giám sát</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>Niềm tin vào công nghệ và AI</h2>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>Chỉ số</th><th>Dữ liệu</th></tr></thead>
+            <tbody>
+                <tr><td>Người Mỹ không thoải mái khi bác sĩ dùng AI</td><td>60%</td></tr>
+                <tr><td>Tin AI sẽ cải thiện kết quả sức khỏe</td><td>38%</td></tr>
+                <tr><td>Tin AI sẽ làm tệ hơn</td><td>33%</td></tr>
+                <tr><td>Tin tưởng chatbot AI cho thông tin sức khỏe</td><td>20%</td></tr>
+                <tr><td>Sẵn sàng dùng chatbot AI cho các triệu chứng nhẹ</td><td>52%</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>Yếu tố ảnh hưởng đến niềm tin</h2>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>Yếu tố / Kết luận</th><th>Dữ liệu / Tác động</th></tr></thead>
+            <tbody>
+                <tr><td>Đã nghe nhiều về AI</td><td>50% thoải mái (so với 30% nếu chưa nghe)</td></tr>
+                <tr><td>GenAI từ nguồn y tế uy tín + bác sĩ tạo</td><td>Giảm lo ngại từ 80% xuống 63%</td></tr>
+                <tr><td>Có kinh nghiệm dùng AI</td><td>Khoảng cách niềm tin thu hẹp</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>Kết luận</h2>
+    <div class="table-wrap">
+        <table>
+            <thead><tr><th>Kết luận</th><th>Chi tiết</th></tr></thead>
+            <tbody>
+                <tr><td>Kết luận</td><td>Người dùng vẫn ưu tiên yếu tố con người (bác sĩ) hơn AI thuần túy.
+CVH nên tiếp cận theo mô hình "Augmented Intelligence" (Bác sĩ được hỗ trợ bởi AI) thay vì AI thay thế bác sĩ.
+Cần minh bạch về nguồn dữ liệu và sự giám sát của bác sĩ trong mọi quy trình AI để xây dựng niềm tin.</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div id="tab2" class="tab-content">
+    <h2>Nhu cầu 12 dịch vụ</h2>
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>STT</th>
+                    <th>Category</th>
+                    <th>Dịch vụ</th>
+                    <th>Painpoint/Insight</th>
+                    <th>Tiêu chí đánh giá</th>
+                    <th>Data</th>
+                    <th>Nhu cầu ước tính chung</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="6">1</td>
+                    <td rowspan="6">CORE</td>
+                    <td rowspan="6">CMR & TMR (Medication Review)</td>
+                    <td rowspan="6">Văn hóa kết hợp đông y nhưng không được tư vấn chính xác bởi bác sĩ Mỹ do khác biệt văn hóa dẫn đến nguy cơ tương tác thuốc</td>
+                    <td>Không tiết lộ việc dùng thảo dược cho bác sĩ</td>
+                    <td>84%</td>
+                    <td rowspan="6">80-90% người Việt 65+ có nhu cầu Medication Review, đặc biệt với khả năng review Tây y + Đông y đồng thời</td>
+                </tr>
+                <tr><td>Nhập viện cấp cứu do ADR - phản ứng có hại của thuốc (người 65+/năm)</td><td>~99,628</td></tr>
+                <tr><td>Người Việt nhập cư dùng Y học cổ truyền</td><td>68%</td></tr>
+                <tr><td>Người cao tuổi có ít nhất 1 thuốc không phù hợp</td><td>68%</td></tr>
+                <tr><td>Người cao tuổi dùng 5+ thuốc</td><td>39-44%</td></tr>
+                <tr><td>Người cao tuổi châu Á có nguy cơ tương tác thuốc Đông - Tây y</td><td>32.6%</td></tr>
+
+                <tr>
+                    <td rowspan="4">2</td>
+                    <td rowspan="4">CORE</td>
+                    <td rowspan="4">Specialist Referral</td>
+                    <td rowspan="4">Khó khăn tự gọi đặt lịch, hiểu thuật ngữ bảo hiểm, không biết khi nào cần gặp BS chuyên khoa và ở đâu</td>
+                    <td>Thời gian chờ đợi lịch hẹn (báo cáo từ người Việt)</td>
+                    <td>≥3 tháng</td>
+                    <td rowspan="4">80-90% người Việt có nhu cầu hỗ trợ specialist navigation, đặc biệt:
+90-95% LEP cần VIP service (MA lo tất cả)
+75-80% English-proficient vẫn cần Plus service (guidance)
+85-90% người lớn tuổi cần comprehensive support</td>
+                </tr>
+                <tr><td>Người không hiểu insurance terms (premium, deductible, copay)</td><td>>50%</td></tr>
+                <tr><td>Không biết tìm chuyên khoa phù hợp</td><td>65%</td></tr>
+                <tr><td>Gặp rào cản ngôn ngữ khi đặt lịch</td><td>70%</td></tr>
+
+                <tr>
+                    <td rowspan="4">3</td>
+                    <td rowspan="4">PREVENTION</td>
+                    <td rowspan="4">Annual Health Check</td>
+                    <td rowspan="4">Biết là quan trọng nhưng lười, sợ tốn kém, không hiểu quyền lợi miễn phí từ bảo hiểm. Cần bác sĩ Việt giải thích ý nghĩa các chỉ số.</td>
+                    <td>Tin rằng khám sức khỏe hàng năm là rất quan trọng</td>
+                    <td>90%</td>
+                    <td rowspan="4">Nhu cầu 80% nếu được nhắc nhở và giải thích quyền lợi miễn phí từ bảo hiểm.</td>
+                </tr>
+                <tr><td>Thực tế đi khám định kỳ đều đặn</td><td>20-30%</td></tr>
+                <tr><td>Không hiểu kết quả xét nghiệm sau khi khám</td><td>80%</td></tr>
+                <tr><td>Bệnh nhân Medicare không biết về quyền lợi Annual Wellness Visit</td><td>75%</td></tr>
+
+                <tr>
+                    <td rowspan="2">4</td>
+                    <td rowspan="2">SUPPORT</td>
+                    <td rowspan="2">Medical Library</td>
+                    <td rowspan="2">Tin giả trên MXH (Facebook/YouTube) quá nhiều, muốn đọc kiến thức chuẩn bằng tiếng Việt.</td>
+                    <td>Tìm kiếm thông tin sức khỏe online</td>
+                    <td>80%</td>
+                    <td rowspan="2">Nhu cầu 70-80% tiếp cận kiến thức chuẩn</td>
+                </tr>
+                <tr><td>Gặp thông tin y tế sai lệch trên mạng xã hội</td><td>65%</td></tr>
+
+                <tr>
+                    <td rowspan="3">5</td>
+                    <td rowspan="3">CORE</td>
+                    <td rowspan="3">24/7 Access (Acute Care)</td>
+                    <td rowspan="3">Lo lắng khi ốm vào đêm/cuối tuần mà không biết hỏi ai, ngại gọi tiếng Anh cho hệ thống Mỹ.</td>
+                    <td>Thăm khám khẩn cấp có thể thay bằng telehealth</td>
+                    <td>30%</td>
+                    <td rowspan="3">70-80% nhu cầu cho các vấn đề sức khỏe cấp tính nhẹ</td>
+                </tr>
+                <tr><td>Cần hỗ trợ y tế ngoài giờ hành chính</td><td>45%</td></tr>
+                <tr><td>Ngại gọi điện bằng tiếng Anh cho phòng cấp cứu</td><td>60%</td></tr>
+
+                <tr>
+                    <td rowspan="4">6</td>
+                    <td rowspan="4">CORE</td>
+                    <td rowspan="4">Chronic Care Mgmt (CCM)</td>
+                    <td rowspan="4">Bệnh mãn tính (Tiểu đường, cao huyết áp) cần theo dõi liên tục thay vì chỉ đi khám định kỳ mỗi 3-6 tháng.</td>
+                    <td>Bệnh nhân mãn tính cần liên lạc với BS giữa các lần khám</td>
+                    <td>70%</td>
+                    <td rowspan="4">Nhu cầu cực cao ở nhóm 55+ (ước tính 85%+)</td>
+                </tr>
+                <tr><td>Có ít nhất 1 bệnh mãn tính (người Mỹ nói chung)</td><td>45%</td></tr>
+                <tr><td>Có từ 2 bệnh mãn tính trở lên (người 65+)</td><td>60%</td></tr>
+                <tr><td>Quên uống thuốc hoặc không tuân thủ phác đồ</td><td>50%</td></tr>
+
+                <tr>
+                    <td rowspan="3">7</td>
+                    <td rowspan="3">SUPPORT</td>
+                    <td rowspan="3">Service & Medical Chat</td>
+                    <td rowspan="3">Ngại gọi điện (Phone anxiety), muốn hỏi nhanh các vấn đề nhỏ qua chat.</td>
+                    <td>Bệnh nhân muốn chat với BS thay vì gọi điện</td>
+                    <td>70%</td>
+                    <td rowspan="3">Nhu cầu 65-75%, đặc biệt cao ở người trẻ (Gen Z, Millennial)</td>
+                </tr>
+                <tr><td>Ưu tiên dùng chat/text (Gen Z)</td><td>60%</td></tr>
+                <tr><td>Mong muốn nhận phản hồi trong vòng 2h</td><td>85%</td></tr>
+
+                <tr>
+                    <td rowspan="2">8</td>
+                    <td rowspan="2">SUPPORT</td>
+                    <td rowspan="2">Precision Lab Advisory</td>
+                    <td rowspan="2">Có kết quả xét nghiệm nhưng BS Mỹ giải thích nhanh, khó hiểu, muốn biết sâu hơn về ý nghĩa bằng tiếng mẹ đẻ.</td>
+                    <td>Tăng trưởng thị trường lab tư vấn/năm</td>
+                    <td>12%</td>
+                    <td rowspan="2">Nhu cầu 50-60% ở nhóm quan tâm sức khỏe chủ động</td>
+                </tr>
+                <tr><td>Mong muốn được giải thích lab kỹ hơn (từ 15-20p)</td><td>70%</td></tr>
+
+                <tr>
+                    <td rowspan="2">9</td>
+                    <td rowspan="2">PLATFORM</td>
+                    <td rowspan="2">Account Registration</td>
+                    <td rowspan="2">Sợ thủ tục rườm rà, app chỉ có tiếng Anh, không biết bắt đầu từ đâu.</td>
+                    <td>Người dùng bỏ app nếu onboarding > 1 phút</td>
+                    <td>25%</td>
+                    <td rowspan="2">Bắt buộc phải đơn giản hóa (Nhu cầu hỗ trợ 90%)</td>
+                </tr>
+                <tr><td>Cần nhân viên hỗ trợ đăng ký trực tiếp/qua điện thoại</td><td>55%</td></tr>
+
+                <tr>
+                    <td rowspan="5">10</td>
+                    <td rowspan="5">PLATFORM</td>
+                    <td rowspan="5">Onboarding (Health Overview)</td>
+                    <td rowspan="5">Không nhớ lịch sử bệnh, thuốc đã dùng khi gặp bác sĩ mới. Muốn quản lý tập trung một nơi.</td>
+                    <td>Bệnh nhân không nhớ rõ tiền sử bệnh/thuốc khi đi khám</td>
+                    <td>40%</td>
+                    <td rowspan="5">Nhu cầu 75-85% để quản lý hồ sơ tập trung</td>
+                </tr>
+                <tr><td>Quan tâm đến việc sở hữu hồ sơ sức khỏe điện tử cá nhân</td><td>72%</td></tr>
+                <tr><td>Bác sĩ đồng ý rằng dữ liệu tập trung giúp giảm sai sót y khoa</td><td>42%</td></tr>
+                <tr><td>Privacy/security là rào cản #1 với người 50+</td><td>33%</td></tr>
+                <tr><td>Gen Z không muốn chia sẻ với bất kỳ ai</td><td>17%</td></tr>
+
+                <tr>
+                    <td rowspan="5">11</td>
+                    <td rowspan="5">MONITORING</td>
+                    <td rowspan="5">Self-360 Monitoring</td>
+                    <td rowspan="5">Con cái muốn theo dõi BP/glucose bố mẹ từ xa + Tech literacy thấp</td>
+                    <td>Người Mỹ ủng hộ remote patient monitoring</td>
+                    <td>80%</td>
+                    <td rowspan="5">60-70% gia đình Việt có con cái muốn theo dõi sức khỏe bố mẹ từ xa; nhưng chỉ 35-40% người cao tuổi có thể tự dùng được technology</td>
+                </tr>
+                <tr><td>Bệnh nhân RPM dự kiến 2024 tại Mỹ</td><td>30 triệu</td></tr>
+                <tr><td>Ủng hộ mạnh mẽ việc tích hợp RPM</td><td>>50%</td></tr>
+                <tr><td>Người 50+ với bệnh mãn tính dùng tech quản lý sức khỏe</td><td>13%</td></tr>
+                <tr><td>Caregivers chăm sóc cha mẹ</td><td>42%</td></tr>
+
+                <tr>
+                    <td rowspan="5">12</td>
+                    <td rowspan="5">CORE</td>
+                    <td rowspan="5">Schedule Video Visit</td>
+                    <td rowspan="5">Cần gặp bác sĩ online thay vì phải đến các phòng khám/bệnh viện do rào cản về địa lý, thời gian, công việc…</td>
+                    <td>Người Mỹ gốc Á dùng video telehealth thấp hơn so với người da trắng</td>
+                    <td>55%</td>
+                    <td rowspan="5">55-65% người Việt có nhu cầu khám video, tăng lên 75%+ nếu bác sĩ nói tiếng Việt</td>
+                </tr>
+                <tr><td>Tỉ lệ hài lòng với telehealth</td><td>89%</td></tr>
+                <tr><td>Người Mỹ từng dùng telehealth</td><td>54%</td></tr>
+                <tr><td>Mức độ ưu tiên video call thấp hơn so với trực tiếp nếu chi phí bằng nhau</td><td>32.1%</td></tr>
+                <tr><td>Mức độ ưu tiên video call thấp hơn so với trực tiếp nếu đã có kinh nghiệm video</td><td>12.8%</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<script>
+    function showTab(n) {
+        const contents = document.querySelectorAll('.tab-content');
+        const btns = document.querySelectorAll('.tab-btn');
+        contents.forEach(c => c.classList.remove('active'));
+        btns.forEach(b => b.classList.remove('active'));
+        document.getElementById('tab' + n).classList.add('active');
+        btns[n].classList.add('active');
+    }
+</script>
+
+</body>
+</html>
